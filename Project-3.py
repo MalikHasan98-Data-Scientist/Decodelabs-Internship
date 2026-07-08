@@ -1,6 +1,4 @@
 # Project 3: Customer Segmentation using Unsupervised Learning
-# Author: [Your Name]
-# Date: July 2026
 
 import pandas as pd
 import numpy as np
